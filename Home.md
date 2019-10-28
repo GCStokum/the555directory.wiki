@@ -8,5 +8,7 @@ Known numbers are then linked to IMDB or other relevant sites of their fictitiou
 * 555-0001
 * 1-800-555-0199 - [Seeholzer Lumber](https://seeholzerlumber.com/) - [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012/)
 * 1-215-555-1410 - [Ex-Deputy So & So : James Ransone](https://www.imdb.com/name/nm0710447/) - [Sinister II](https://www.imdb.com/title/tt2752772/)
+* 555-6386 - [Bill's (segment "The Gas Station")](https://www.imdb.com/title/tt0106449/characters/nm0001019?ref_=tt_cl_t4) - [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
+* 555-9911 - [Dr. Lock, Roslwell Hair Growth Center]() - [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * 555-9998
 * 555-9999
