@@ -14,7 +14,7 @@ Known numbers are then linked to IMDB or other relevant sites of their fictitiou
 * ###-555-6386 : [Bill's Auto](https://www.imdb.com/title/tt0106449/characters/nm0001019?ref_=tt_cl_t4) : [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * 311-555-8674 : [Property Department of Army In Case Of Emergency](https://zombie.fandom.com/wiki/Trioxin) : [Return of the Living Dead III](https://www.imdb.com/title/tt0107953/)
 * 404-555-9653 : [CDC of Atlanta](https://www.cdc.gov/) : [OUTBREAK](https://www.imdb.com/title/tt0114069/)
-* ###-555-9911 : Dr. Lock, Roswell Hair Growth Center : [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
+* ###-555-9911 : [Dr. Lock, Roswell Hair Growth Center](https://en.wikipedia.org/wiki/Body_Bags_(film)) : [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * ###-555-9998
 * ###-555-9999
 
