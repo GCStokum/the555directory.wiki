@@ -5,7 +5,7 @@ Known numbers are then linked to IMDB or other relevant sites of their fictitiou
 
 * 555-0000
 * 555-0001
-* 415-555-0136 - [Johnnie](https://www.imdb.com/name/nm3312826/) - [The Assignment](https://www.imdb.com/title/tt5034474/)
+* 415-555-0136 : [Johnnie](https://www.imdb.com/name/nm3312826/) : [The Assignment](https://www.imdb.com/title/tt5034474/)
 * 201-555-0199 - [Joseph D. Pistone](https://en.wikipedia.org/wiki/Joseph_D._Pistone) - [Donny Brasco](https://www.imdb.com/title/tt0119008/)
 * 800-555-0199 - [Seeholzer Lumber](https://seeholzerlumber.com/) - [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012/)
 * 215-555-1410 - [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) - [Sinister II](https://www.imdb.com/title/tt2752772/)
