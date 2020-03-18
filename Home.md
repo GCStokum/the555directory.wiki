@@ -10,9 +10,11 @@ Known numbers are then linked to IMDB or other relevant sites of their fictitiou
 * 800-555-0199 - [Seeholzer Lumber](https://seeholzerlumber.com/) - [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012/)
 * 215-555-1410 - [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) - [Sinister II](https://www.imdb.com/title/tt2752772/)
 * 555-3900 - Teen Driving School - [The Naked Gun: From the Files of Police Squad!](https://www.imdb.com/title/tt0095705/?ref_=fn_al_tt_1)
+* 212-555-HAIR (4247) - [Morrie's Wig Shop (26 Queens Boulevard, Queens, New York.  Next to the Suite Nite Club.)](https://goo.gl/maps/6H7EFshKeQVHzR7T8) - [GoodFellas](https://www.imdb.com/title/tt0099685)
 * 555-6386 - [Bill's Auto](https://www.imdb.com/title/tt0106449/characters/nm0001019?ref_=tt_cl_t4) - [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
-* 555-9911 - Dr. Lock, Roswell Hair Growth Center - [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * 311-555-8674 - [Property Department of Army In Case Of Emergency](https://zombie.fandom.com/wiki/Trioxin) - [Return of the Living Dead III](https://www.imdb.com/title/tt0107953/)
 * 404-555-9653 - [CDC of Atlanta](https://www.cdc.gov/) - [OUTBREAK](https://www.imdb.com/title/tt0114069/)
+* 555-9911 - Dr. Lock, Roswell Hair Growth Center - [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * 555-9998
 * 555-9999
+
