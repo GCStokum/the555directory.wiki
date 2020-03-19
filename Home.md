@@ -1,7 +1,7 @@
 Welcome to the the555directory!
 
-the following are ordered by their last 4 digits, including any number that Does have an area code.
-Known numbers are then linked to IMDB or other relevant sites of their fictitious use.
+the following are ordered by their **last 4 digits**, including any number that Does have an area code.
+Known numbers are then linked to the fictitious reference in use, and then to their factual reference such as IMDB or other relevant site.
 
 * ###-555-0000
 * ###-555-0001
