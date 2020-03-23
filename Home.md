@@ -18,3 +18,6 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-9998
 * ###-555-9999
 
+* ###-555-TALK
+* ###-555-CHAT
+Ray's Radio Show? The Stand
