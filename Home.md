@@ -18,6 +18,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-5555 : DONNY TEACHES GUITAR : [A Late Show With Stephen Colbert](https://en.wikipedia.org/wiki/List_of_The_Late_Show_with_Stephen_Colbert_episodes_(2020))
 * ###-555-6386 : [Bill's Auto](https://www.imdb.com/title/tt0106449/characters/nm0001019?ref_=tt_cl_t4) : [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
 * ###-555-7433 : [John Doe 83's Mother, Jerolyn](https://www.imdb.com/name/nm0004309/?ref_=tt_cl_t3) : [The Sender](https://www.imdb.com/title/tt0084658/?ref_=fn_al_tt_1)
+* 613-555-8247 : [Canada Revenue Agency Scammers](https://www.canada.ca/en/revenue-agency.html) : [Trailer Park Boys Animated Series S02E03](https://www.imdb.com/title/tt12351000/?ref_=ttep_ep3)
 * 311-555-8674 : [Property Department of Army In Case Of Emergency](https://zombie.fandom.com/wiki/Trioxin) : [Return of the Living Dead III](https://www.imdb.com/title/tt0107953/)
 * 404-555-9653 : [CDC of Atlanta](https://www.cdc.gov/) : [OUTBREAK](https://www.imdb.com/title/tt0114069/)
 * ###-555-9911 : [Dr. Lock, Roswell Hair Growth Center](https://en.wikipedia.org/wiki/Body_Bags_(film)) : [Body Bags](https://www.imdb.com/title/tt0106449/?ref_=fn_al_tt_1)
