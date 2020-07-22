@@ -13,6 +13,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * 770-555-0176 : Pam Lor Realty (Contact: Glory Maitland) : [The Outsider](https://www.imdb.com/title/tt8550800)
 * 201-555-0199 : [Joseph D. Pistone](https://en.wikipedia.org/wiki/Joseph_D._Pistone) : [Donny Brasco](https://www.imdb.com/title/tt0119008/)
+* 242-555-0199 : [Alex Dimitrios' "ELIPSIS" txt to Carlos' cell](https://www.imdb.com/name/nm0763216/) : [Casino Royal](https://www.imdb.com/title/tt0381061/)
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012/)
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/?ref_=fn_al_tt_1)
