@@ -21,7 +21,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/?ref_=fn_al_tt_1)
 * ###-555-2649 : Mike Steuben's office @ Auto Rent : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
 
-* 555-328-2888 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) ''Note use of 555 AREA code instead of exchange!''
+* 555-328-2888 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) _Note use of 555 AREA code instead of exchange!_
 
 * ###-555-3900 : Teen Driving School : [The Naked Gun: From the Files of Police Squad!](https://www.imdb.com/title/tt0095705/?ref_=fn_al_tt_1)
 * 212-555-HAIR(4247) : [Morrie's Wig Shop (26 Queens Boulevard. Next to the Suite Nite Club.)](https://goo.gl/maps/6H7EFshKeQVHzR7T8) : [GoodFellas](https://www.imdb.com/title/tt0099685)
