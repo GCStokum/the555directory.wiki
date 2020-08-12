@@ -14,15 +14,14 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * 770-555-0176 : Pam Lor Realty (Contact: Glory Maitland) : [The Outsider](https://www.imdb.com/title/tt8550800)
 * 201-555-0199 : [Joseph D. Pistone](https://en.wikipedia.org/wiki/Joseph_D._Pistone) : [Donny Brasco](https://www.imdb.com/title/tt0119008/)
+* 215-555-0199 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) _Continuity error ties into alternate 2888 number!_
 * 242-555-0199 : [Alex Dimitrios' "ELLIPSIS" txt to Carlos' cell](https://www.imdb.com/name/nm0763216/) : [Casino Royal](https://www.imdb.com/title/tt0381061/)
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012/)
 * ###-555-1212 : [Carlos Francesco](https://www.imdb.com/name/nm0224007) : [Batman : the Killing Joke](https://www.imdb.com/title/tt4853102/)
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/?ref_=fn_al_tt_1)
 * ###-555-2649 : Mike Steuben's office @ Auto Rent : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
-
 * 555-328-2888 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) _Note use of 555 AREA code instead of exchange!_
-
 * ###-555-3900 : Teen Driving School : [The Naked Gun: From the Files of Police Squad!](https://www.imdb.com/title/tt0095705/?ref_=fn_al_tt_1)
 * 212-555-HAIR(4247) : [Morrie's Wig Shop (26 Queens Boulevard. Next to the Suite Nite Club.)](https://goo.gl/maps/6H7EFshKeQVHzR7T8) : [GoodFellas](https://www.imdb.com/title/tt0099685)
 * ###-555-5555 : DONNY TEACHES GUITAR : [A Late Show With Stephen Colbert](https://en.wikipedia.org/wiki/List_of_The_Late_Show_with_Stephen_Colbert_episodes_(2020))
