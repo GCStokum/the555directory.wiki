@@ -14,6 +14,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 415-555-0136 : [Johnnie](https://www.imdb.com/name/nm3312826/) : [The Assignment](https://www.imdb.com/title/tt5034474)
 * ###-555-0164 : [Alexandra Amberson, Regal Auctioneers](https://www.imdb.com/name/nm0491079) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
+* 701-555-0175 : [Dr. Cask's Cell](https://www.imdb.com/name/nm1296459) : [Nocturne](https://www.imdb.com/title/tt11044858)
 * 770-555-0176 : Pam Lor Realty (Contact: Glory Maitland) : [The Outsider](https://www.imdb.com/title/tt8550800)
 * 201-555-0199 : [Joseph D. Pistone](https://en.wikipedia.org/wiki/Joseph_D._Pistone) : [Donny Brasco](https://www.imdb.com/title/tt0119008)
 * 215-555-0199 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) _Continuity error ties into alternate 2888 number!_
