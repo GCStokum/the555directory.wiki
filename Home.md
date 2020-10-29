@@ -8,7 +8,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0000
 * ###-555-0001
 * 212-555-0037 : Andrew Hanson's Tel. : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
-* ###-555-0122 : [Maddy](https://www.imdb.com/name/nm0588616) : [Trailer Park Boys Animated Series](https://www.imdb.com/title/tt9818244)
+* ###-555-0122 : [Maddy](https://www.imdb.com/name/nm0588616) : [Trailer Park Boys Animated Series S01E02 : The Pepperoni Cobra](https://www.imdb.com/title/tt9818244)
 * 410-555-0126 : [Frank Morrison](https://www.imdb.com/name/nm0000237/) : [Domestic Disturbance](https://www.imdb.com/title/tt0249478)
 * ###-555-0127 : Rebecca's Cell : [Heist](https://www.imdb.com/title/tt3276924)
 * 604-555-0131 : [Henry Brogan's burner cell](https://www.imdb.com/title/tt1025100/characters/nm0000226) : [Gemini Man](https://www.imdb.com/title/tt1025100)
@@ -22,7 +22,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 242-555-0199 : [Alex Dimitrios' "ELLIPSIS" txt to Carlos' cell](https://www.imdb.com/name/nm0763216/) : [Casino Royal](https://www.imdb.com/title/tt0381061/)
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012)
 * 800-555-0199 : Hazmat Elimination Co. (Danvers, MA) : [Session 9](https://www.imdb.com/title/tt0261983)
-* ###-555-0426 : Jacob Collins' Missing Flyer : [Trailer Park Boys SS07E05 : The Mustard Tiger](https://www.imdb.com/title/tt1006253)
+* ###-555-0426 : Jacob Collins' Missing Flyer : [Trailer Park Boys S07E05 : The Mustard Tiger](https://www.imdb.com/title/tt1006253)
 * ###-555-1212 : [Carlos Francesco](https://www.imdb.com/name/nm0224007) : [Batman : the Killing Joke](https://www.imdb.com/title/tt4853102/)
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/?ref_=fn_al_tt_1)
