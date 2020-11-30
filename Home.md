@@ -17,6 +17,7 @@ ghost busters! placeholder!
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * 701-555-0175 : [Dr. Henry Cask's Cell](https://www.imdb.com/name/nm1296459) : [Nocturne](https://www.imdb.com/title/tt11044858)
 * 770-555-0176 : Pam Lor Realty (Contact: Glory Maitland) : [The Outsider](https://www.imdb.com/title/tt8550800)
+* ###-555-0193 : [Lefty Lucy](https://youtu.be/cygx0Ng6qMk?t=23) : [This Old Tony](https://www.youtube.com/user/featony)
 * 201-555-0199 : [Joseph D. Pistone](https://en.wikipedia.org/wiki/Joseph_D._Pistone) : [Donny Brasco](https://www.imdb.com/title/tt0119008)
 * 215-555-0199 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356/) : [Guns Akimbo](https://www.imdb.com/title/tt6902676/) _Continuity error ties into alternate 2888 number!_
 * 242-555-0199 : [Alex Dimitrios' "ELLIPSIS" txt to Carlos' cell](https://www.imdb.com/name/nm0763216/) : [Casino Royal](https://www.imdb.com/title/tt0381061/)
