@@ -7,12 +7,12 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0001
 * 212-555-0037 : Andrew Hanson's Tel. : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
 * ###-555-0122 : [Maddy](https://www.imdb.com/name/nm0588616) : [Trailer Park Boys Animated Series S01E02 : The Pepperoni Cobra](https://www.imdb.com/title/tt9818244)
-* 914-555-0124 : Robert Miller : [Law and Order SVU S20E24 End Game](https://www.imdb.com/title/tt9628210/) _1 of 2 of same episode_
+* 914-555-0124 : Robert Miller : [Law and Order : SVU S20E24 : End Game](https://www.imdb.com/title/tt9628210/) _1 of 2 of same episode_
 * 410-555-0126 : [Frank Morrison](https://www.imdb.com/name/nm0000237/) : [Domestic Disturbance](https://www.imdb.com/title/tt0249478)
 * ###-555-0127 : Rebecca's Cell : [Heist](https://www.imdb.com/title/tt3276924)
 * 604-555-0131 : [Henry Brogan's burner cell](https://www.imdb.com/title/tt1025100/characters/nm0000226) : [Gemini Man](https://www.imdb.com/title/tt1025100)
 * 415-555-0136 : [Johnnie](https://www.imdb.com/name/nm3312826/) : [The Assignment](https://www.imdb.com/title/tt5034474)
-* 631-555-0138 : Brooke Davis : [Law and Order SVU S20E24 End Game](https://www.imdb.com/title/tt9628210/) _2 of 2 of same episode_
+* 631-555-0138 : Brooke Davis : [Law and Order : SVU S20E24 : End Game](https://www.imdb.com/title/tt9628210/) _2 of 2 of same episode_
 * 212-555-0163 : East Village Plumbing Supply : [A Walk Among the Tombstones](https://www.imdb.com/title/tt0365907/)
 * ###-555-0164 : [Alexandra Amberson, Regal Auctioneers](https://www.imdb.com/name/nm0491079) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
