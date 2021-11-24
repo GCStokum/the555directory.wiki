@@ -7,6 +7,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0001
 * 212-555-0037 : Andrew Hanson's Tel. : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
 * ###-555-0122 : [Maddy](https://www.imdb.com/name/nm0588616) : [Trailer Park Boys Animated Series S01E02 : The Pepperoni Cobra](https://www.imdb.com/title/tt9818244)
+* ###-555-0123 : God in the [Bruce Almighty home video](555-0123) release; later changed to 776-2323
 * 914-555-0124 : Robert Miller : [Law and Order : SVU S20E24 : End Game](https://www.imdb.com/title/tt9628210/) _1 of 2 of same episode_
 * 410-555-0126 : [Frank Morrison](https://www.imdb.com/name/nm0000237/) : [Domestic Disturbance](https://www.imdb.com/title/tt0249478)
 * ###-555-0127 : Rebecca's Cell : [Heist](https://www.imdb.com/title/tt3276924)
@@ -43,6 +44,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 800-555-4444 : The Family Heart Center : [Robocop](https://www.imdb.com/title/tt0093870)
 * ###-555-5555 : DONNY TEACHES GUITAR : [A Late Show With Stephen Colbert](https://en.wikipedia.org/wiki/List_of_The_Late_Show_with_Stephen_Colbert_episodes_(2020))
 * 917-555-6098 : Andrew Hanson's Cell : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963)
+* ###-555-6162 : [Mobile phone in the A-Team's van](https://www.imdb.com/title/tt0504235/trivia)
 * ###-555-6231 : PharmaKom Unlisted Frontdesk : [Johnny Mnemonic](https://www.imdb.com/title/tt0113481)
 * ###-555-6386 : [Bill's Auto](https://www.imdb.com/title/tt0106449/characters/nm0001019) : [Body Bags](https://www.imdb.com/title/tt0106449)
 * ###-555-7433 : [John Doe 83's Mother, Jerolyn](https://www.imdb.com/name/nm0004309) : [The Sender](https://www.imdb.com/title/tt0084658)
