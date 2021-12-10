@@ -32,6 +32,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 207-555-1212 : State of Maine Directory Assistance : [Stephen King's IT](https://en.wikipedia.org/wiki/It_(novel))
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
 * 415-555-1439 : Steve Everett's Pager : [True Crime](https://www.imdb.com/title/tt0139668)
+* ###-555-1943 :  Kimberly's Tel.[https://www.imdb.com/name/nm0362955] : [Brainscan](https://www.imdb.com/title/tt0109327/)
 * 323-555-2291 : Arroga Realty : [Within](https://www.imdb.com/title/tt3612320/)
 * 415-555-2368 : GHOSTBUSTERS : [Ghostbusters](https://www.imdb.com/title/tt0087332)
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/?ref_=fn_al_tt_1)
