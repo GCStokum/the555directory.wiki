@@ -3,7 +3,7 @@ Welcome to the the555directory!
 the following are ordered by their **last 4 digits**, including any number that Does have an area code.
 Known numbers are then linked to the fictitious reference in use, and then to their factual reference such as IMDB or other relevant site.
 
-
+ 
 
 * ###-555-0000
 * ###-555-0001
@@ -30,6 +30,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012)
 * 800-555-0199 : Hazmat Elimination Co. (Danvers, MA) : [Session 9](https://www.imdb.com/title/tt0261983)
 * ###-555-0426 : Jacob Collins' Missing Flyer : [Trailer Park Boys S07E05 : The Mustard Tiger](https://www.imdb.com/title/tt1006253)
+* 3#2-555-0690 : Trinity's Hack Line, Heart O' The City Hotel : [The Matrix](https://www.imdb.com/title/tt0133093)
 * ###-555-1212 : [Carlos Francesco](https://www.imdb.com/name/nm0224007) : [Batman : the Killing Joke](https://www.imdb.com/title/tt4853102/)
 * 207-555-1212 : State of Maine Directory Assistance : [Stephen King's IT](https://en.wikipedia.org/wiki/It_(novel))
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
