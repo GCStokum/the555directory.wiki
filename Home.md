@@ -19,6 +19,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0134 : Teddy : [Memento](https://www.imdb.com/title/tt0209144/)
 * 415-555-0136 : [Johnnie](https://www.imdb.com/name/nm3312826/) : [The Assignment](https://www.imdb.com/title/tt5034474)
 * 631-555-0138 : Brooke Davis : [Law and Order : SVU S20E24 : End Game](https://www.imdb.com/title/tt9628210/) _2 of 2 of same episode_
+* 740-555-0148 : Johnson Construction : [Mr. Mercedes](https://www.imdb.com/title/tt6483992/?ref_=ttep_ep4)
 * 801-555-0148 : Darby's Sister Devin : [NO EXIT](https://www.imdb.com/title/tt7550014)
 * 212-555-0163 : East Village Plumbing Supply : [A Walk Among the Tombstones](https://www.imdb.com/title/tt0365907/)
 * ###-555-0164 : [Alexandra Amberson, Regal Auctioneers](https://www.imdb.com/name/nm0491079) : [Wishmaster](https://www.imdb.com/title/tt0120524)
