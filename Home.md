@@ -38,6 +38,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 242-555-0199 : [Alex Dimitrios' "ELLIPSIS" txt to Carlos' cell](https://www.imdb.com/name/nm0763216/) : [Casino Royal](https://www.imdb.com/title/tt0381061/)
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012)
 * 800-555-0199 : Hazmat Elimination Co. (Danvers, MA) : [Session 9](https://www.imdb.com/title/tt0261983)
+* 800-555-0199 : [Madam Giuseppina "Pina" Auriemma]() : [House of Gucci](https://www.imdb.com/title/tt11214590/)
 * ###-555-0426 : Jacob Collins' Missing Flyer : [Trailer Park Boys S07E05 : The Mustard Tiger](https://www.imdb.com/title/tt1006253)
 * 3#2-555-0690 : Trinity's Hack Line, Heart O' The City Hotel : [The Matrix](https://www.imdb.com/title/tt0133093)
 * ###-555-1212 : [Carlos Francesco](https://www.imdb.com/name/nm0224007) : [Batman : the Killing Joke](https://www.imdb.com/title/tt4853102/)
