@@ -67,6 +67,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-6386 : [Bill's Auto](https://www.imdb.com/title/tt0106449/characters/nm0001019) : [Body Bags](https://www.imdb.com/title/tt0106449)
 * ###-555-7433 : [John Doe 83's Mother, Jerolyn](https://www.imdb.com/name/nm0004309) : [The Sender](https://www.imdb.com/title/tt0084658)
 * ###-555-7717 : Crescent Cab Co. : [Poltergeist](https://www.imdb.com/title/tt0084516)
+* ###-555-8008 : Order your VEGGIE MASHER Now! : [V/H/S/94](https://www.imdb.com/title/tt14867006/)
 * ###-555-8171 : [American Movers]() : [The FBI Files S06E19](https://en.wikipedia.org/wiki/List_of_The_FBI_Files_episodes) _Actual Yellow-pages listing edited to 555_
 * 613-555-8247 : [Canada Revenue Agency Scammers](https://www.canada.ca/en/revenue-agency.html) : [Trailer Park Boys Animated Series S02E03](https://www.imdb.com/title/tt12351000/?ref_=ttep_ep3)
 * 973-555-8402 : [Have Info On This Man?](https://en.wikipedia.org/wiki/Matty_Matheson) : [Matty Matheson's Home Style Cookery Ep. 1](https://youtu.be/RGQc-ZNkmzA)
