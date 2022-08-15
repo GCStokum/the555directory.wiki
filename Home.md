@@ -7,8 +7,6 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-0000
 
 
-
-
 * ###-555-0001 : Simon Gruber CORRECT Answer : [Die Hard: With a Vengeance](https://www.imdb.com/title/tt0112864/)
 * 212-555-0037 : Andrew Hanson's Tel. : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
 * 310-555-0101 : [Ella's](https://www.imdb.com/name/nm10424479) Ballet Instructor : [You Should Have Left](https://www.imdb.com/title/tt8201852)
@@ -46,6 +44,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 215-555-1410 : [Ex-Deputy So & So](https://www.imdb.com/name/nm0710447/) : [Sinister II](https://www.imdb.com/title/tt2752772/)
 * 415-555-1439 : Steve Everett's Pager : [True Crime](https://www.imdb.com/title/tt0139668)
 * ###-555-1943 : [Kimberly's Tel.](https://www.imdb.com/name/nm0362955) : [Brainscan](https://www.imdb.com/title/tt0109327/)
+* 555-150-2198 : [Michael Kranefuss](https://en.wikipedia.org/wiki/Michael_Kranefuss), Director, Special Vehicle Operations, Ford Motor Company : [Bad Sport : Need for Weed](https://www.imdb.com/title/tt15528088/)
 * 323-555-2291 : Arroga Realty : [Within](https://www.imdb.com/title/tt3612320/)
 * 415-555-2368 : GHOSTBUSTERS : [Ghostbusters](https://www.imdb.com/title/tt0087332)
 * ###-555-2401 : Simon Gruber INCORRECT Answer : [Die Hard: With a Vengeance](https://www.imdb.com/title/tt0112864/)
