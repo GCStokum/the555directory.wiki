@@ -26,6 +26,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 212-555-0163 : East Village Plumbing Supply : [A Walk Among the Tombstones](https://www.imdb.com/title/tt0365907/)
 * ###-555-0164 : [Alexandra Amberson, Regal Auctioneers](https://www.imdb.com/name/nm0491079) : [Wishmaster](https://www.imdb.com/title/tt0120524)
 * ###-555-0165 : [Wendy Derleth](https://www.imdb.com/name/nm0641266) : [Wishmaster](https://www.imdb.com/title/tt0120524)
+* 207-555-0166 : [Officer Josh Moore's Cell] : [The Sinner S04E07](https://www.imdb.com/title/tt6048596)
 * 218-555-0169 : [Gwen Swanson Missing Poster] : [The Silencing](https://www.imdb.com/title/tt7149730/)
 * ###-555-0174 : Abduction Hotline : [Law and Order : SVU S12E20 : Totem](https://www.imdb.com/tt1865798/)
 * 701-555-0175 : [Dr. Henry Cask's Cell](https://www.imdb.com/name/nm1296459) : [Nocturne](https://www.imdb.com/title/tt11044858)
