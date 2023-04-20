@@ -17,6 +17,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 410-555-0126 : [Frank Morrison](https://www.imdb.com/name/nm0000237/) : [Domestic Disturbance](https://www.imdb.com/title/tt0249478)
 * ###-555-0127 : Rebecca's Cell : [Heist](https://www.imdb.com/title/tt3276924)
 * 604-555-0131 : [Henry Brogan's burner cell](https://www.imdb.com/title/tt1025100/characters/nm0000226) : [Gemini Man](https://www.imdb.com/title/tt1025100)
+* ###-555-0134 : [Marla Singer](https://www.imdb.com/title/tt0137523/characters/nm0000307) : [Fight Club](https://www.imdb.com/title/tt0137523/)
 * ###-555-0134 : Teddy : [Memento](https://www.imdb.com/title/tt0209144/)
 * 415-555-0136 : [Johnnie](https://www.imdb.com/name/nm3312826/) : [The Assignment](https://www.imdb.com/title/tt5034474)
 * ###-555-0136 : [Harry Ambrose's cell](https://www.imdb.com/name/nm0000597) : [The Sinner S02E03](https://www.imdb.com/title/tt6048596)
