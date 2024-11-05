@@ -6,6 +6,10 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 
 * ###-555-0000
 
+* ###-555-0001 : The Substance Clinic : [The Substance](https://www.imdb.com/title/tt17526714/)
+* ###-555-0001 : Fred's Number : [The Substance](https://www.imdb.com/title/tt17526714/)
+* ###-555-0001 : Troy's Number : [The Substance](https://www.imdb.com/title/tt17526714/)
+* ###-555-0001 : Exterminator : [The Substance](https://www.imdb.com/title/tt17526714/)
 
 * ###-555-0001 : Simon Gruber CORRECT Answer : [Die Hard: With a Vengeance](https://www.imdb.com/title/tt0112864/)
 * 212-555-0037 : Andrew Hanson's Tel. : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963/)
