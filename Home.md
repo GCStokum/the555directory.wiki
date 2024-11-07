@@ -50,6 +50,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * 800-555-0199 : [Seeholzer Lumber](https://seeholzerlumber.com/) : [Velvet Buzzsaw](https://www.imdb.com/title/tt7043012)
 * 800-555-0199 : Hazmat Elimination Co. (Danvers, MA) : [Session 9](https://www.imdb.com/title/tt0261983)
 * 800-555-0199 : [Madam Giuseppina "Pina" Auriemma]() : [House of Gucci](https://www.imdb.com/title/tt11214590/)
+* ###-555-0235 : LOST CAT : [Apt Pupil](https://www.imdb.com/title/tt0118636)
 * ###-555-0426 : Jacob Collins' MISSING Flyer : [Trailer Park Boys S07E05 : The Mustard Tiger](https://www.imdb.com/title/tt1006253)
 * 3#2-555-0690 : Trinity's Hack Line, Heart O' The City Hotel : [The Matrix](https://www.imdb.com/title/tt0133093)
 * 303-555-0187 : Suspect James Massey's cell : [Unbelievable](https://www.imdb.com/title/tt7909970/)
