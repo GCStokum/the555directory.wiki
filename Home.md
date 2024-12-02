@@ -69,6 +69,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-2401 : Simon Gruber INCORRECT Answer : [Die Hard: With a Vengeance](https://www.imdb.com/title/tt0112864)
 * ###-555-CHAT(2428) : Ray's Radio Show : [The Stand](https://www.imdb.com/title/tt0108941/)
 * ###-555-2649 : Mike Steuben's office @ Auto Rent : [Before the Devil Knows You're Dead](https://www.imdb.com/title/tt0292963)
+* 212-555-2660 : Edgar's Reward Poster, Please Call : [ERIC S01E03](https://www.imdb.com/title/tt26654395)
 * 555-328-2888 : [Harris, Miles Lee](https://www.imdb.com/name/nm0705356) : [Guns Akimbo](https://www.imdb.com/title/tt6902676) _Note use of 555 AREA code instead of exchange!_
 * 800-555-FEAR(3327) : Brainscan Game Network : [Brainscan](https://www.imdb.com/title/tt0109327/)
 * ###-555-3711 : Derry, Maine's Hospital : [Stephen King's IT](https://en.wikipedia.org/wiki/It_(novel))
@@ -89,6 +90,7 @@ Known numbers are then linked to the fictitious reference in use, and then to th
 * ###-555-7433 : [John Doe 83's Mother, Jerolyn](https://www.imdb.com/name/nm0004309) : [The Sender](https://www.imdb.com/title/tt0084658)
 * ###-555-7583 : [Rachael's VID-PHON](https://www.imdb.com/title/tt0083658/characters/nm0000707) : [Blade Runner](https://www.imdb.com/title/tt0083658)
 * ###-555-7717 : Crescent Cab Co. : [Poltergeist](https://www.imdb.com/title/tt0084516)
+* SAFE(7233)-555-7891 : IF YOU SEE SOMETHING, SAY SOMETHING : [ERIC S01E03](https://www.imdb.com/title/tt26654395)
 * ###-555-8008 : Order your VEGGIE MASHER Now! : [V/H/S/94](https://www.imdb.com/title/tt14867006/)
 * ###-555-8171 : [American Movers]() : [The FBI Files S06E19](https://en.wikipedia.org/wiki/List_of_The_FBI_Files_episodes) _Actual Yellow-pages listing edited to 555_
 * 613-555-8247 : [Canada Revenue Agency Scammers](https://www.canada.ca/en/revenue-agency.html) : [Trailer Park Boys Animated Series S02E03](https://www.imdb.com/title/tt12351000/?ref_=ttep_ep3)
